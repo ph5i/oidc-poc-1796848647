@@ -1,0 +1,12 @@
+{
+  "issuer": "https://ph5i.github.io/oidc-poc-1796848647/v7",
+  "authorization_endpoint": "https://grafana.lovable.dev/api/health",
+  "token_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/v7/token",
+  "userinfo_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/v7/userinfo",
+  "jwks_uri": "https://ph5i.github.io/oidc-poc-1796848647/v7/.well-known/jwks.json",
+  "response_types_supported": ["code"],
+  "subject_types_supported": ["public"],
+  "id_token_signing_alg_values_supported": ["RS256"],
+  "scopes_supported": ["openid", "email", "profile"],
+  "claims_supported": ["sub", "iss", "aud", "exp", "iat", "email"]
+}
